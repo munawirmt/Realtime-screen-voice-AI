@@ -68,7 +68,8 @@ pip install -e .
 Create a `.env` file in the root directory and add your API keys:
 ```env
 GEMINI_API_KEY=your_gemini_api_key_here
-ENVIRONMENT=development
+DEEPGRAM_API_KEY=your_deepgram_api_key_here
+CARTESIA_API_KEY=your_cartesia_api_key_here
 ```
 
 ---
